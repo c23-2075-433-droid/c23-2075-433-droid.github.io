@@ -1,0 +1,175 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>ISMS Portal — Jhesza Mhei Daquis</title>
+  <meta name="description" content="Case study: the ISMS Portal, which combines the DMS, AuditFlow and ABRA under one login with central user, access and department management.">
+  <meta name="color-scheme" content="light dark">
+  <meta name="theme-color" content="#FAFAFA" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#101010" media="(prefers-color-scheme: dark)">
+  <link rel="canonical" href="https://c23-2075-433-droid.github.io/projects/isms-portal.html">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="ISMS Portal — Jhesza Mhei Daquis">
+  <meta property="og:description" content="Case study: the ISMS Portal, which combines the DMS, AuditFlow and ABRA under one login with central user, access and department management.">
+  <meta property="og:url" content="https://c23-2075-433-droid.github.io/projects/isms-portal.html">
+  <meta property="og:image" content="https://c23-2075-433-droid.github.io/assets/images/og-image.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="../favicon.svg" type="image/svg+xml">
+  <script>
+    (function () {
+      try {
+        var t = localStorage.getItem("theme");
+        if (t !== "light" && t !== "dark") t = matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light";
+        document.documentElement.setAttribute("data-theme", t);
+      } catch (e) { document.documentElement.setAttribute("data-theme", "light"); }
+      document.documentElement.classList.add("js");
+    })();
+  </script>
+  <link rel="preload" href="../assets/fonts/InterDisplay-SemiBold.woff" as="font" type="font/woff" crossorigin>
+  <link rel="stylesheet" href="../css/base.css">
+  <link rel="stylesheet" href="../css/layout.css">
+  <link rel="stylesheet" href="../css/components.css">
+  <link rel="stylesheet" href="../css/case-study.css">
+  <link rel="stylesheet" href="../css/demos.css">
+  <script src="../js/theme.js" defer></script>
+  <script src="../js/main.js" defer></script>
+  <script src="../js/gallery.js" defer></script>
+  <script src="../data/demo-data.js" defer></script>
+  <script src="../js/demos.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header" data-header>
+    <div class="container nav-bar">
+      <a class="wordmark" href="../index.html" aria-label="Jhesza Daquis — home">Jhesza Daquis</a>
+      <nav class="site-nav" id="site-nav" aria-label="Primary">
+        <ul role="list" class="site-nav__list">
+          <li><a href="../index.html">Home</a></li>
+          <li><a href="../index.html#about">About</a></li>
+          <li><a href="../index.html#work" aria-current="true">Projects</a></li>
+          <li><a href="../index.html#experience">Experience</a></li>
+          <li><a href="../index.html#skills">Skills</a></li>
+          <li><a href="../index.html#contact">Contact</a></li>
+        </ul>
+      </nav>
+      <div class="nav-actions">
+        <button class="icon-btn" type="button" data-theme-toggle aria-label="Switch to dark theme">
+          <svg class="icon-moon" aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>
+          <svg class="icon-sun" aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
+        </button>
+        <button class="icon-btn menu-btn" type="button" data-menu-toggle aria-controls="site-nav" aria-expanded="false" aria-label="Open menu">
+          <svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><path class="menu-line menu-line--top" d="M4 8h16"/><path class="menu-line menu-line--bottom" d="M4 16h16"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <div class="container"><p class="cs-back"><a href="../index.html#work">← All projects</a></p></div>
+    <header class="container cs-hero">
+      <div class="cs-hero__copy">
+        <p class="label">Case study 04 · Internship · Access management</p>
+        <h1 class="cs-hero__title">ISMS Portal</h1>
+        <p class="lead cs-hero__lead">One portal for the DMS, AuditFlow and ABRA: a single login, one list of users, per-system access and shared departments.</p>
+      </div>
+      <dl class="spec">
+        <dt>Role</dt><dd>Developer, working with one other intern</dd>
+        <dt>Period</dt><dd>October 1–8, 2026</dd>
+        <dt>Stack</dt><dd>Google Apps Script, JavaScript, HTML, CSS, Google Sheets, Gmail</dd>
+        <dt>Status</dt><dd>Turned over October 22, 2026; scheduled for company use in 2027</dd>
+      </dl>
+    </header>
+    <figure class="container cs-cover">
+      <img src="../assets/images/projects/isms-portal/departments-1600.webp" srcset="../assets/images/projects/isms-portal/departments-800.webp 800w, ../assets/images/projects/isms-portal/departments-1600.webp 1600w" sizes="(min-width: 80em) 1280px, 100vw" width="1600" height="750" alt="ISMS Portal departments and sections page, with DMS, AuditFlow, ABRA and Admin in the top navigation" fetchpriority="high">
+    </figure>
+
+    <div class="container cs-body">
+      <nav class="toc" aria-label="On this page">
+        <p class="label toc__title">On this page</p>
+        <ol>
+          <li><a href="#overview" data-toc-link>Overview</a></li>
+          <li><a href="#features" data-toc-link>Key features</a></li>
+          <li><a href="#process" data-toc-link>Development process</a></li>
+          <li><a href="#demo" data-toc-link>Try the demo</a></li>
+          <li><a href="#screenshots" data-toc-link>Screenshots</a></li>
+        </ol>
+      </nav>
+      <div class="cs-content">
+      <section class="cs-section" id="overview" aria-labelledby="overview-h">
+        <h2 id="overview-h">Overview</h2>
+        <p>By October the department had three separate systems, each with its own login and user list. We reviewed the features of each and combined them into one portal. The top navigation switches between <a href="document-management.html">DMS</a>, <a href="auditflow.html">AuditFlow</a>, <a href="risk-assessment.html">ABRA</a> and an Admin area, while each system keeps its own sidebar.</p>
+      </section>
+
+      <section class="cs-section" id="features" aria-labelledby="features-h">
+        <h2 id="features-h">Key features</h2>
+        <ul class="features">
+          <li><strong>Unified login</strong>One sign-in gives access to every system the user is allowed to use.</li>
+          <li><strong>Central user management</strong>One user list for all systems, with status and last login.</li>
+          <li><strong>Per-system access</strong>Each user gets No access, Admin (full access) or User (read and write) for DMS, AuditFlow and ABRA separately.</li>
+          <li><strong>Departments and sections</strong>Managed once in the portal and shared by all three systems.</li>
+          <li><strong>Connected data</strong>Data is shared between the systems instead of being maintained in each one.</li>
+          <li><strong>Consistent interface</strong>A shared look across the portal and the three systems.</li>
+        </ul>
+      </section>
+
+      <section class="cs-section" id="process" aria-labelledby="process-h">
+        <h2 id="process-h">Development process</h2>
+        <ol class="steps">
+          <li><time datetime="2026-10-01">Oct 1</time><span>Planned how to combine the three systems and reviewed each system's features.</span></li>
+          <li><time datetime="2026-10-05">Oct 5</time><span>Started integrating the systems into the portal: navigation and menu.</span></li>
+          <li><time datetime="2026-10-06">Oct 6</time><span>Unified login and access; fixed integration errors.</span></li>
+          <li><time datetime="2026-10-07">Oct 7</time><span>Connected data between the systems and tested the combined system.</span></li>
+          <li><time datetime="2026-10-08">Oct 8</time><span>Bug fixes and UI consistency.</span></li>
+        </ol>
+      </section>
+
+      <section class="cs-section" id="demo" aria-labelledby="demo-h">
+        <h2 id="demo-h">Try the demo</h2>
+        <p>Pick a sample user and change their access to each system to see which systems they can open after signing in.</p>
+        <div class="demo" data-demo="portal">
+          <div class="demo__bar">
+            <p class="demo__notice"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M12 11v5M12 8h.01"/></svg><span>Interactive portfolio demonstration using fictional data. This is not the original production system.</span></p>
+            <button type="button" class="btn btn--secondary btn--small" data-demo-reset>Reset demo</button>
+          </div>
+          <div class="demo__body" data-demo-body><p class="demo__noscript">This demonstration needs JavaScript. The screenshots below show the original system.</p></div>
+          <p class="visually-hidden" role="status" aria-live="polite" data-demo-live></p>
+        </div>
+      </section>
+
+      <section class="cs-section" id="screenshots" aria-labelledby="screenshots-h">
+        <h2 id="screenshots-h">Screenshots</h2>
+              <div class="gallery" data-gallery>
+        <ul role="list" class="gallery__grid">
+          <li data-view="admin">
+            <button class="gallery__item" type="button" data-full="../assets/images/projects/isms-portal/add-user-1600.webp" data-w="1600" data-h="750" data-caption="Adding a user with access per system">
+              <span class="gallery__frame"><img src="../assets/images/projects/isms-portal/add-user-800.webp" srcset="../assets/images/projects/isms-portal/add-user-800.webp 800w, ../assets/images/projects/isms-portal/add-user-1600.webp 1600w" sizes="(min-width: 56.25em) 30vw, 100vw" width="800" height="375" alt="Add User dialog with access dropdowns for DMS, AuditFlow and ABRA; user list behind it blurred" loading="lazy" decoding="async"></span>
+              <span class="gallery__caption">Adding a user with access per system</span>
+            </button>
+          </li>
+          <li data-view="admin">
+            <button class="gallery__item" type="button" data-full="../assets/images/projects/isms-portal/departments-1600.webp" data-w="1600" data-h="750" data-caption="Departments and sections shared by all systems">
+              <span class="gallery__frame"><img src="../assets/images/projects/isms-portal/departments-800.webp" srcset="../assets/images/projects/isms-portal/departments-800.webp 800w, ../assets/images/projects/isms-portal/departments-1600.webp 1600w" sizes="(min-width: 56.25em) 30vw, 100vw" width="800" height="375" alt="Departments and Sections page listing departments with codes, sections and user counts" loading="lazy" decoding="async"></span>
+              <span class="gallery__caption">Departments and sections shared by all systems</span>
+            </button>
+          </li>
+        </ul>
+        <p class="cs-note">Screenshots from the original system. Names, email addresses, document titles and business figures are blurred.</p>
+      </div>
+      </section>
+      </div>
+    </div>
+
+    <nav class="container pager" aria-label="More projects">
+      <a href="risk-assessment.html"><span class="label">← Previous</span><span class="pager__title">Asset-Based Risk Assessment System</span></a>
+      <a class="pager__next" href="attendance-kpi.html"><span class="label">Next →</span><span class="pager__title">Attendance KPI Report</span></a>
+    </nav>
+  </main>
+
+  <footer class="site-footer container">
+    <p>© 2026 Jhesza Mhei Daquis</p>
+    <p><a href="../index.html#contact">Get in touch →</a></p>
+    <p><a href="#main">Back to top ↑</a></p>
+  </footer>
+</body>
+</html>

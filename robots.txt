@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://c23-2075-433-droid.github.io/sitemap.xml
